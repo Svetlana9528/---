@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <locale.h>
 #include <windows.h>
-#include "../arrays.h"
+#include "../src/arrays.h"
 
 int main(void)
 {
